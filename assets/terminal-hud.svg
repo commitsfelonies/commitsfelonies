@@ -34,7 +34,7 @@
     <g transform="translate(30 68)" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="14">
       <text x="0" y="0" fill="#FF4FA3">$ <tspan fill="#E9E2F8">inspect --profile commitsfelonies --verified</tspan></text>
 
-      <text x="0" y="30" fill="#A855F7">developer   <tspan fill="#7E6FA1">::</tspan> <tspan fill="#FFFFFF">Onkar Achyuth (@commitsfelonies)</tspan></text>
+      <text x="0" y="30" fill="#A855F7">developer   <tspan fill="#7E6FA1">::</tspan> <tspan fill="#FFFFFF">Achyu (@commitsfelonies)</tspan></text>
       <text x="0" y="56" fill="#A855F7">focus       <tspan fill="#7E6FA1">::</tspan> <tspan fill="#E2D9F3">Full-stack Java/Spring backends, React/TS UIs, Tauri desktop apps</tspan></text>
       <text x="0" y="82" fill="#A855F7">flagship    <tspan fill="#7E6FA1">::</tspan> <tspan fill="#FF79B9">GarageOS</tspan> <tspan fill="#B5A6D4">(Java 21 · Spring Modulith · PostgreSQL · React 19 · Three.js · Tauri 2)</tspan></text>
       <text x="0" y="108" fill="#A855F7">fork / oss  <tspan fill="#7E6FA1">::</tspan> <tspan fill="#35D9E8">larp</tspan> <tspan fill="#B5A6D4">(Community-enhanced fork · Rust · HLSL · D3D12 · GPU diagnostics)</tspan></text>
