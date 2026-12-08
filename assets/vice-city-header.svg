@@ -207,7 +207,7 @@
     </rect>
 
     <!-- Role & Stack Line -->
-    <text x="64" y="195" fill="#E9E2F8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="1.4">ONKAR ACHYUTH  ·  FULL-STACK SYSTEMS &amp; GRAPHICS TOOLING</text>
+    <text x="64" y="195" fill="#E9E2F8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="1.4">ACHYU  ·  FULL-STACK SYSTEMS &amp; GRAPHICS TOOLING</text>
     <text x="64" y="220" fill="#B5A6D4" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13.5" letter-spacing="0.8">Java 21 · Spring Boot · React 19 · TypeScript · Rust · PostgreSQL · Tauri 2</text>
 
     <!-- Bottom HUD Chips -->

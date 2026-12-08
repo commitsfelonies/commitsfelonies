@@ -4,7 +4,7 @@
 
 <br /><br />
 
-<img src="./assets/terminal-hud.svg" width="100%" alt="Developer telemetry terminal for Onkar Achyuth (@commitsfelonies)" />
+<img src="./assets/terminal-hud.svg" width="100%" alt="Developer telemetry terminal for Achyu (@commitsfelonies)" />
 
 </div>
 
