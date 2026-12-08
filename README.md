@@ -14,36 +14,46 @@
 
 ## About
 
-I am **Achyu** (`@commitsfelonies`), a software developer building full-stack web and desktop systems with **Java 21**, **Spring Boot**, **TypeScript**, **React**, **PostgreSQL**, and **Rust / Tauri**.
+I'm **Achyu** (`@commitsfelonies`), an aspiring software developer interested in full-stack engineering, desktop applications, graphics programming, and game technology.
 
-My primary work centers on designing modular, production-structured backends, typed React interfaces, containerized deployments, and automated test suites—alongside exploring 3D web rendering and Windows DirectX 12 compatibility tooling.
+I'm currently learning software development through hands-on projects, exploring real-world engineering concepts across backend systems, databases, frontend interfaces, and desktop integration.
 
-- **Architecture & Backends:** Modular monolith design with Spring Modulith, Flyway database migrations, role-based access control, JWT + WebAuthn authentication, and S3-compatible document workflows.
-- **Interfaces & Desktop:** Responsive TypeScript / React 19 web applications, Three.js interactive 3D viewports, and Windows desktop packaging via Tauri 2.
-- **Compatibility & Runtime Tooling:** Tracking GPU performance, shader pipelines, and DirectX 12 runtime troubleshooting through community-maintained open-source forks.
+- **Currently Learning:** Java, Spring Boot, TypeScript, React, and full-stack development.
+- **Building:** GarageOS, an automotive ownership and fleet management platform.
+- **Exploring:** Rust, Tauri, Three.js, graphics compatibility, and game-related technologies.
+- **Interested In:** Software architecture, open-source development, and game development.
 
 <br />
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
-## Technology Stack
+## Technologies Across My Projects
 
-Verified technologies used across active public repositories:
+The technologies listed below appear across my projects and forks. Inclusion here reflects tools used or explored in those repositories—not proficiency ratings or claims of independent mastery.
 
-| Category | Stack | Icons |
+| Status | Focus & Technologies | Icons |
 | :--- | :--- | :---: |
-| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS v4, HTML5, CSS3 | <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css&theme=dark" height="32" alt="React, TypeScript, Vite, Tailwind CSS, HTML5, CSS3" /> |
-| **Backend** | Java 21, Spring Boot 3, Spring Modulith, Spring Security, Maven | <img src="https://skillicons.dev/icons?i=java,spring,maven&theme=dark" height="32" alt="Java, Spring Boot, Maven" /> |
-| **Programming Languages** | Java, TypeScript, Rust, JavaScript, PowerShell | <img src="https://skillicons.dev/icons?i=java,ts,rust,js,powershell&theme=dark" height="32" alt="Java, TypeScript, Rust, JavaScript, PowerShell" /> |
-| **Databases & Storage** | PostgreSQL 16, Flyway Migrations, S3-Compatible Object Storage (AWS SDK v2) | <img src="https://skillicons.dev/icons?i=postgres,aws&theme=dark" height="32" alt="PostgreSQL, AWS S3 SDK" /> |
-| **Infrastructure & Tools** | Docker, Nginx, GitHub Actions, Git, Vitest, Playwright | <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,git,vitest&theme=dark" height="32" alt="Docker, Nginx, GitHub Actions, Git, Vitest" /> |
-| **Graphics & Game-Related** | Three.js / React Three Fiber, Tauri 2, Rust, DirectX 12 / HLSL | <img src="https://skillicons.dev/icons?i=threejs,tauri,rust&theme=dark" height="32" alt="Three.js, Tauri, Rust" /> |
+| **Currently Learning** | Java, Spring Boot, TypeScript, React, PostgreSQL | <img src="https://skillicons.dev/icons?i=java,spring,ts,react,postgres&theme=dark" height="32" alt="Java, Spring Boot, TypeScript, React, PostgreSQL" /> |
+| **Used in My Projects** | Vite, Tailwind CSS, HTML5, CSS3, JavaScript, Spring Modulith, Spring Security, Maven, Flyway, AWS SDK v2 (S3), Docker, Nginx, GitHub Actions, Git, Vitest, Playwright, PowerShell | <img src="https://skillicons.dev/icons?i=vite,tailwind,html,css,js,maven,aws,docker,nginx,githubactions,git,vitest,powershell&theme=dark" height="32" alt="Vite, Tailwind CSS, HTML5, CSS3, JavaScript, Maven, AWS SDK, Docker, Nginx, GitHub Actions, Git, Vitest, PowerShell" /> |
+| **Exploring** | Rust, Tauri 2, Three.js / React Three Fiber, DirectX 12, HLSL, and C / C++ *(via forked compatibility tooling)* | <img src="https://skillicons.dev/icons?i=rust,tauri,threejs,cpp,c&theme=dark" height="32" alt="Rust, Tauri, Three.js, C++, C" /> |
 
 <br />
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## Featured Projects
+
+<!--
+Future Project Entry Template (keep consistent for every new project):
+
+### [Project Name](https://github.com/commitsfelonies/<repo>)
+
+- **Purpose:** What the project does and the problem it explores.
+- **Role & Contribution:** My actual responsibilities and specific contributions.
+- **Technologies Used:** Languages, frameworks, databases, and tools present in the project.
+- **AI Tooling:** Whether AI development tools (such as Google Antigravity) assisted with implementation.
+- **What I Learned / Explored:** Concepts, workflows, or technical areas I personally learned while working on it.
+-->
 
 ### [GarageOS](https://github.com/commitsfelonies/GarageOS)
 
@@ -54,12 +64,14 @@ Verified technologies used across active public repositories:
 </div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,java,spring,postgres,threejs,tauri,rust,docker&theme=dark" height="34" alt="GarageOS verified technology stack" />
+  <img src="https://skillicons.dev/icons?i=react,ts,java,spring,postgres,threejs,tauri,rust,docker&theme=dark" height="34" alt="Technologies used in GarageOS" />
 </p>
 
-An original full-stack vehicle ownership, compliance, and fleet management platform combining a **Java 21 + Spring Boot 3 / Spring Modulith** backend, **PostgreSQL 16** (`V1`–`V8` Flyway migrations), S3-compatible private document storage, a **React 19 + TypeScript + Three.js** web interface, and a **Tauri 2 (Rust)** Windows desktop client.
-
-- **Key Systems:** Multi-role RBAC, Argon2id + WebAuthn passkeys + rotating refresh tokens, fuel/maintenance/compliance telemetry, CSV/XLSX/PDF exports, and GitHub Actions CI.
+- **Purpose:** GarageOS is an independently driven full-stack automotive ownership, compliance, and fleet management project. It combines a **Java 21 + Spring Boot 3 / Spring Modulith** backend, **PostgreSQL 16** (`V1`–`V8` Flyway migrations), S3-compatible private document storage, Argon2id + JWT + WebAuthn authentication, multi-role RBAC, CSV/XLSX/PDF exports, a **React 19 + TypeScript + Three.js** web interface, and a **Tauri 2 (Rust)** Windows desktop client.
+- **Role & Development Approach:** Directed project scope, feature design, UI/UX iterations, and local testing workflows. Implementation was developed with assistance from **Google's Antigravity AI development environment**, rather than authored entirely manually line by line.
+- **Technologies Used:** Java 21, Spring Boot 3, Spring Modulith, Spring Security, PostgreSQL 16, Flyway, AWS SDK v2 (S3), React 19, TypeScript, Vite, Tailwind CSS v4, Three.js, Tauri 2, Rust, Docker, Nginx, GitHub Actions, Vitest, Playwright.
+- **AI Tooling:** Built with assistance from **Google Antigravity**.
+- **What I Learned / Explored:** How modular monolith boundaries, Flyway database migrations, token-based auth and RBAC, containerized multi-service Docker deployments, 3D web canvases, and Tauri desktop bridges fit together in a full-stack system.
 - **Repository:** [commitsfelonies/GarageOS](https://github.com/commitsfelonies/GarageOS)
 
 ---
@@ -73,12 +85,14 @@ An original full-stack vehicle ownership, compliance, and fleet management platf
 </div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,cpp,c,py&theme=dark" height="34" alt="LARP repository languages" />
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,py&theme=dark" height="34" alt="Languages present in the upstream LARP repository" />
 </p>
 
-A **community-enhanced fork** of [`larpcity/larp`](https://github.com/larpcity/larp), a Windows Xbox Series to **DirectX 12** compatibility layer (GPL-3.0, containing no game files or assets). *This is an upstream community project maintained by its core contributors, not an original project authored by me.*
-
-- **Technical Areas:** **Rust** compatibility runtime, **DirectX 12** & **HLSL** shader compatibility, **GPU performance** profiling, and **game runtime troubleshooting** (including NVIDIA RTX crash diagnostics and log triage).
+- **Purpose:** A **community-enhanced fork** of [`larpcity/larp`](https://github.com/larpcity/larp), an open-source Windows Xbox Series to **DirectX 12** compatibility layer (GPL-3.0, containing no game files or assets). *The project is authored and maintained by its upstream community contributors; I am not a core developer or maintainer.*
+- **Role & Contribution:** Public fork used to follow upstream builds, run the compatibility layer locally, and participate in bug reporting and runtime log/crash diagnostics on NVIDIA RTX hardware.
+- **Technologies in Upstream Codebase:** Rust, DirectX 12, HLSL, C++, C, Python.
+- **AI Tooling:** Upstream open-source project; not developed by me.
+- **What I Learned / Explored:** Graphics compatibility workflows, GPU performance behavior, game runtime troubleshooting, and how bug reports, crash logs, and issue triage operate in an active open-source project.
 - **Repository:** [commitsfelonies/larp](https://github.com/commitsfelonies/larp)
 
 <br />
