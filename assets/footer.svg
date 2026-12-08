@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-labelledby="f-title f-desc">
+  <title id="f-title">COMMITSFELONIES Vice City Footer</title>
+  <desc id="f-desc">Subtle neon sunset horizon and palm silhouette footer matching the Vice City cyberpunk aesthetic.</desc>
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10101C"/>
+      <stop offset="50%" stop-color="#18122B"/>
+      <stop offset="100%" stop-color="#242039"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#FF4FA3"/>
+      <stop offset="100%" stop-color="#FF7847"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4FA3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10101C" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="1200" height="128" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="128" fill="url(#footBg)"/>
+    <path d="M0 78 Q300 44 600 76 T1200 72 L1200 128 L0 128 Z" fill="url(#waveGrad)"/>
+    <path d="M0 78 Q300 44 600 76 T1200 72" fill="none" stroke="url(#footLine)" stroke-width="2"/>
+    <path d="M0 96 Q320 68 640 94 T1200 90" fill="none" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <text x="600" y="50" text-anchor="middle" fill="#FF79B9" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="3">COMMITSFELONIES // VICE-NET ARCHIVE</text>
+    <text x="600" y="108" text-anchor="middle" fill="#B5A6D4" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="11.5" letter-spacing="1.5">JAVA 21 · SPRING BOOT · REACT 19 · TYPESCRIPT · RUST · POSTGRESQL</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="126" rx="13" fill="none" stroke="url(#footLine)" stroke-opacity="0.45" stroke-width="1.2"/>
+</svg>

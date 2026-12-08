@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="vc-title vc-desc">
+  <title id="vc-title">COMMITSFELONIES — Vice City Cyberpunk Developer Profile</title>
+  <desc id="vc-desc">Futuristic Vice City sunset banner with neon pink and violet city skyline, palm silhouettes, animated horizon grid, and COMMITSFELONIES typography.</desc>
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0A14"/>
+      <stop offset="50%" stop-color="#17122B"/>
+      <stop offset="100%" stop-color="#242039"/>
+    </linearGradient>
+
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF7847"/>
+      <stop offset="48%" stop-color="#FF4FA3"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FF79B9"/>
+      <stop offset="100%" stop-color="#FF4FA3"/>
+    </linearGradient>
+
+    <linearGradient id="neonBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4FA3"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF7847"/>
+    </linearGradient>
+
+    <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4FA3" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#A855F7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10101C" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <radialGradient id="pinkAura" cx="78%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#FF4FA3" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10101C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftAura" cx="20%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10101C" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="scanSweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4FA3" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF79B9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FF4FA3" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="neonGlow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
+
+    <clipPath id="sunSlices">
+      <rect x="780" y="34" width="240" height="106"/>
+      <rect x="780" y="144" width="240" height="16"/>
+      <rect x="780" y="165" width="240" height="14"/>
+      <rect x="780" y="185" width="240" height="11"/>
+      <rect x="780" y="202" width="240" height="9"/>
+      <rect x="780" y="217" width="240" height="7"/>
+      <rect x="780" y="230" width="240" height="8"/>
+    </clipPath>
+
+    <clipPath id="gridClip">
+      <rect x="0" y="238" width="1200" height="102"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Sky & Ambient Auras -->
+    <rect width="1200" height="340" fill="url(#skyGrad)"/>
+    <rect width="1200" height="340" fill="url(#pinkAura)"/>
+    <rect width="1200" height="340" fill="url(#leftAura)"/>
+
+    <!-- Subtle Stars -->
+    <g fill="#FF79B9" opacity="0.55">
+      <circle cx="95" cy="42" r="1.2"/>
+      <circle cx="210" cy="70" r="1"/>
+      <circle cx="340" cy="36" r="1.4"/>
+      <circle cx="485" cy="64" r="1"/>
+      <circle cx="615" cy="40" r="1.5"/>
+      <circle cx="715" cy="82" r="1"/>
+      <circle cx="1075" cy="44" r="1.3"/>
+      <circle cx="1140" cy="92" r="1.1"/>
+      <circle cx="670" cy="115" r="1.1" fill="#35D9E8"/>
+      <circle cx="1030" cy="68" r="1.2" fill="#35D9E8"/>
+    </g>
+
+    <!-- Segmented Vice City Sunset Orb -->
+    <circle cx="900" cy="154" r="118" fill="#FF4FA3" opacity="0.22" filter="url(#softBlur)"/>
+    <circle cx="900" cy="154" r="108" fill="url(#sunGrad)" clip-path="url(#sunSlices)"/>
+
+    <!-- Distant City Skyline Silhouette -->
+    <path d="M0 238 L0 198 L28 198 L28 175 L54 175 L54 206 L82 206 L82 152 L116 152 L116 188 L142 188 L142 212 L200 212 L200 184 L235 184 L235 208 L595 208 L595 170 L628 170 L628 134 L662 134 L662 186 L690 186 L690 156 L724 156 L724 196 L755 196 L755 142 L784 142 L784 114 L816 114 L816 180 L848 180 L848 198 L952 198 L952 164 L986 164 L986 126 L1022 126 L1022 174 L1054 174 L1054 146 L1090 146 L1090 190 L1124 190 L1124 162 L1162 162 L1162 196 L1200 196 L1200 238 Z"
+          fill="#161129" opacity="0.92"/>
+
+    <!-- Foreground Skyline Towers (Right) -->
+    <path d="M680 238 L680 186 L712 186 L712 160 L740 160 L740 202 L772 202 L772 172 L802 172 L802 212 L978 212 L978 168 L1012 168 L1012 196 L1046 196 L1046 152 L1078 152 L1078 188 L1116 188 L1116 174 L1152 174 L1152 238 Z"
+          fill="#0E0B1A"/>
+
+    <!-- Tiny Neon Building Windows -->
+    <g fill="#FF79B9" opacity="0.55">
+      <rect x="638" y="146" width="5" height="3"/>
+      <rect x="648" y="146" width="5" height="3"/>
+      <rect x="638" y="156" width="5" height="3"/>
+      <rect x="794" y="126" width="6" height="3" fill="#35D9E8"/>
+      <rect x="794" y="136" width="6" height="3"/>
+      <rect x="996" y="138" width="6" height="3"/>
+      <rect x="1006" y="138" width="6" height="3" fill="#35D9E8"/>
+      <rect x="996" y="148" width="6" height="3"/>
+      <rect x="1056" y="164" width="5" height="3" fill="#FF7847"/>
+      <rect x="1065" y="164" width="5" height="3"/>
+      <rect x="1056" y="174" width="5" height="3"/>
+    </g>
+
+    <!-- Palm Tree Silhouettes (Right Framing Sunset) -->
+    <g fill="#0A0814">
+      <!-- Tall Right Palm -->
+      <path d="M1076 238 Q1066 175 1042 114 L1049 112 Q1074 174 1085 238 Z"/>
+      <path d="M1044 114 Q1008 92 978 106 Q1010 102 1042 116 Z"/>
+      <path d="M1045 113 Q1014 76 986 80 Q1018 88 1043 114 Z"/>
+      <path d="M1046 112 Q1042 70 1018 58 Q1038 78 1045 113 Z"/>
+      <path d="M1046 113 Q1072 72 1106 78 Q1076 86 1048 114 Z"/>
+      <path d="M1047 114 Q1084 94 1114 112 Q1082 106 1047 116 Z"/>
+      <path d="M1046 116 Q1066 130 1086 146 Q1062 134 1044 117 Z"/>
+      <!-- Secondary Palm -->
+      <path d="M1132 238 Q1138 188 1152 142 L1158 144 Q1144 190 1140 238 Z"/>
+      <path d="M1154 143 Q1124 124 1098 134 Q1128 132 1153 145 Z"/>
+      <path d="M1155 142 Q1138 108 1114 106 Q1138 118 1154 143 Z"/>
+      <path d="M1155 142 Q1176 108 1196 114 Q1176 120 1157 143 Z"/>
+      <path d="M1156 144 Q1184 134 1200 148 Q1180 142 1156 146 Z"/>
+    </g>
+
+    <!-- Perspective Cyber Horizon Grid -->
+    <g clip-path="url(#gridClip)">
+      <rect x="0" y="238" width="1200" height="102" fill="url(#horizonGlow)"/>
+      <!-- Perspective Vertical Lines -->
+      <g stroke="#A855F7" stroke-opacity="0.34" stroke-width="1">
+        <line x1="600" y1="238" x2="600" y2="340"/>
+        <line x1="540" y1="238" x2="430" y2="340"/>
+        <line x1="480" y1="238" x2="260" y2="340"/>
+        <line x1="420" y1="238" x2="80" y2="340"/>
+        <line x1="360" y1="238" x2="-120" y2="340"/>
+        <line x1="660" y1="238" x2="770" y2="340"/>
+        <line x1="720" y1="238" x2="940" y2="340"/>
+        <line x1="780" y1="238" x2="1120" y2="340"/>
+        <line x1="840" y1="238" x2="1320" y2="340"/>
+        <line x1="900" y1="238" x2="1480" y2="340"/>
+        <line x1="300" y1="238" x2="-280" y2="340"/>
+      </g>
+      <!-- Horizontal Perspective Grid Lines -->
+      <g stroke="#FF4FA3" stroke-opacity="0.30" stroke-width="1">
+        <line x1="0" y1="246" x2="1200" y2="246"/>
+        <line x1="0" y1="257" x2="1200" y2="257"/>
+        <line x1="0" y1="271" x2="1200" y2="271"/>
+        <line x1="0" y1="289" x2="1200" y2="289"/>
+        <line x1="0" y1="312" x2="1200" y2="312"/>
+      </g>
+      <!-- Animated Grid Pulse -->
+      <line x1="0" y1="238" x2="1200" y2="238" stroke="#FF4FA3" stroke-width="2" opacity="0.65">
+        <animate attributeName="y1" values="238;340" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="238;340" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0.08" dur="4.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- Horizon Neon Beam -->
+    <line x1="0" y1="238" x2="1200" y2="238" stroke="url(#neonBar)" stroke-width="2.5" filter="url(#neonGlow)"/>
+
+    <!-- Left Content Backdrop Scrim for Crisp Readability -->
+    <rect x="34" y="34" width="690" height="256" rx="14" fill="#10101C" fill-opacity="0.62" stroke="#FF4FA3" stroke-opacity="0.22"/>
+
+    <!-- Top Telemetry Bar -->
+    <g transform="translate(64 68)">
+      <circle cx="6" cy="-4" r="4" fill="#FF4FA3">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="20" y="0" fill="#FF79B9" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2.5">SYS.IDENTITY // VICE-NET TERMINAL</text>
+      <text x="530" y="0" fill="#35D9E8" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="12" letter-spacing="1.5">[GITHUB::ONLINE]</text>
+    </g>
+
+    <!-- Main Brand Typography -->
+    <g transform="translate(62 142)">
+      <!-- Neon Glow Underlay -->
+      <text x="0" y="0" fill="#FF4FA3" opacity="0.45" font-family="'Segoe UI', 'Arial Black', Impact, system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="4" filter="url(#neonGlow)">COMMITSFELONIES</text>
+      <!-- Sharp Foreground Title -->
+      <text x="0" y="0" fill="url(#titleGrad)" font-family="'Segoe UI', 'Arial Black', Impact, system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="4">COMMITSFELONIES</text>
+    </g>
+
+    <!-- Accent Gradient Rule -->
+    <rect x="64" y="162" width="380" height="3" rx="1.5" fill="url(#neonBar)">
+      <animate attributeName="width" values="260;420;260" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Role & Stack Line -->
+    <text x="64" y="195" fill="#E9E2F8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="1.4">ONKAR ACHYUTH  ·  FULL-STACK SYSTEMS &amp; GRAPHICS TOOLING</text>
+    <text x="64" y="220" fill="#B5A6D4" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13.5" letter-spacing="0.8">Java 21 · Spring Boot · React 19 · TypeScript · Rust · PostgreSQL · Tauri 2</text>
+
+    <!-- Bottom HUD Chips -->
+    <g transform="translate(64 246)" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="128" height="26" rx="6" fill="#242039" stroke="#FF4FA3" stroke-opacity="0.7"/>
+      <text x="64" y="17" text-anchor="middle" fill="#FF79B9">MODULAR MONOLITH</text>
+
+      <rect x="140" y="0" width="116" height="26" rx="6" fill="#242039" stroke="#A855F7" stroke-opacity="0.7"/>
+      <text x="198" y="17" text-anchor="middle" fill="#D8B4FE">3D / D3D12</text>
+
+      <rect x="268" y="0" width="124" height="26" rx="6" fill="#242039" stroke="#FF7847" stroke-opacity="0.7"/>
+      <text x="330" y="17" text-anchor="middle" fill="#FFB08E">TAURI DESKTOP</text>
+
+      <rect x="404" y="0" width="112" height="26" rx="6" fill="#242039" stroke="#35D9E8" stroke-opacity="0.65"/>
+      <text x="460" y="17" text-anchor="middle" fill="#8FF0FA">DOCKER / CI</text>
+    </g>
+
+    <!-- Subtle Moving Scanline Sweep -->
+    <rect x="0" y="-40" width="1200" height="40" fill="url(#scanSweep)">
+      <animate attributeName="y" values="-40;340" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp Outer Neon Border -->
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="url(#neonBar)" stroke-width="1.6" stroke-opacity="0.7"/>
+</svg>
