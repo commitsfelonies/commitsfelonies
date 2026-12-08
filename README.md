@@ -102,7 +102,7 @@ A **community-enhanced fork** of [`larpcity/larp`](https://github.com/larpcity/l
 <br />
 
 <p>
-  <img src="https://ghchart.rshah.org/FF4FA3/commitsfelonies" width="92%" alt="GitHub contribution graph for commitsfelonies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=commitsfelonies&theme=radical" width="90%" alt="GitHub contribution graph and activity summary for commitsfelonies" />
 </p>
 
 </div>
