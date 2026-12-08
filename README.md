@@ -14,7 +14,7 @@
 
 ## About
 
-I am **Onkar Achyuth** (`@commitsfelonies`), a software developer building full-stack web and desktop systems with **Java 21**, **Spring Boot**, **TypeScript**, **React**, **PostgreSQL**, and **Rust / Tauri**.
+I am **Achyu** (`@commitsfelonies`), a software developer building full-stack web and desktop systems with **Java 21**, **Spring Boot**, **TypeScript**, **React**, **PostgreSQL**, and **Rust / Tauri**.
 
 My primary work centers on designing modular, production-structured backends, typed React interfaces, containerized deployments, and automated test suites—alongside exploring 3D web rendering and Windows DirectX 12 compatibility tooling.
 
